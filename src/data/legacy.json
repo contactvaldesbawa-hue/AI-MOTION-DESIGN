@@ -1,0 +1,967 @@
+{
+ "portrait": [
+  {
+   "provider": "vimeo",
+   "id": "1256009044",
+   "title": "Pub Coca-Cola · version pop",
+   "w": 9,
+   "h": 16,
+   "tag": "Pub · 9:16",
+   "note": "Format vertical pour TikTok, Reels et statuts."
+  },
+  {
+   "provider": "vimeo",
+   "id": "1255555142",
+   "title": "Pub de Noël · fêtes",
+   "w": 9,
+   "h": 16,
+   "tag": "Pub · 9:16",
+   "note": "Pub saisonnière pour un petit commerce."
+  },
+  {
+   "provider": "vimeo",
+   "id": "1255655374",
+   "title": "Rejoins AI Motion Design",
+   "w": 9,
+   "h": 16,
+   "tag": "Formation · 9:16",
+   "note": "La présentation de la formation, en vertical."
+  }
+ ],
+ "landscape": [
+  {
+   "provider": "vimeo",
+   "id": "1254998266",
+   "title": "Celtiis · vitesse, quotidien",
+   "w": 16,
+   "h": 9,
+   "tag": "Pub · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1254998268",
+   "title": "GDIZ Glo-Djigbé · Bénin",
+   "w": 16,
+   "h": 9,
+   "tag": "Maquette · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1254998267",
+   "title": "Bénin : 300 ans en 2 min",
+   "w": 16,
+   "h": 9,
+   "tag": "Histoire animée · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1254998269",
+   "title": "Pub promo Celtiis Bénin",
+   "w": 16,
+   "h": 9,
+   "tag": "Pub · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1254998307",
+   "title": "Présentation Sodéco Bénin",
+   "w": 16,
+   "h": 9,
+   "tag": "Entreprise · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1255025430",
+   "title": "Code page de vente · pub",
+   "w": 16,
+   "h": 9,
+   "tag": "Pub · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1255025429",
+   "title": "Montage IA · avant / après",
+   "w": 16,
+   "h": 9,
+   "tag": "Avant / après · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1255453961",
+   "title": "Pub motion · formation",
+   "w": 16,
+   "h": 9,
+   "tag": "Pub · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1255453963",
+   "title": "Pub Sprite · cinéma",
+   "w": 16,
+   "h": 9,
+   "tag": "Pub · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1255555143",
+   "title": "Pub pour commerçante",
+   "w": 16,
+   "h": 9,
+   "tag": "Commerce local · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1255555058",
+   "title": "Pub Noël · petit commerce",
+   "w": 16,
+   "h": 9,
+   "tag": "Commerce local · 16:9"
+  },
+  {
+   "provider": "vimeo",
+   "id": "1256012084",
+   "title": "Pub Coca-Cola · cinéma",
+   "w": 16,
+   "h": 9,
+   "tag": "Pub · 16:9"
+  }
+ ],
+ "apps": [
+  {
+   "title": "L’Héritage des Sept Terres",
+   "kind": "Jeu d’aventure · arcade",
+   "desc": "Jeu de type arcade et de réflexion : 5 mondes, 50 niveaux, 4 modes, 6 types de perles et 6 bonus. « Vise, tire, combine et protège le royaume ! »",
+   "image": {
+    "src": "https://ik.imagekit.io/ufov4j4ys/jeu-perles-du-baobab-01.png",
+    "w": 1861,
+    "h": 907
+   }
+  },
+  {
+   "title": "Perles du Baobab",
+   "kind": "Vidéo du jeu",
+   "desc": "Présentation du gameplay, des mondes et des modes de jeu.",
+   "video": {
+    "provider": "wistia",
+    "id": "3af34r6icw",
+    "title": "Perles du Baobab — vidéo du jeu",
+    "w": 960,
+    "h": 464
+   }
+  },
+  {
+   "title": "Le Voleur : Nuit d’Azur",
+   "kind": "Aventure 3D · navigateur",
+   "desc": "Aventure 3D jouable directement dans un navigateur, en français, avec crédits et licences préservés.",
+   "video": {
+    "provider": "wistia",
+    "id": "i9k82fvnao",
+    "title": "Le Voleur : Nuit d’Azur",
+    "w": 960,
+    "h": 410
+   },
+   "link": {
+    "href": "https://ombrevole-dpig3gzg.manus.game/",
+    "label": "Jouer au jeu"
+   }
+  },
+  {
+   "title": "ImportMarge",
+   "kind": "Application · calcul de rentabilité",
+   "desc": "Application qui calcule la rentabilité de tes importations avant d’acheter.",
+   "video": {
+    "provider": "vimeo",
+    "id": "1240747138",
+    "title": "ImportMarge",
+    "w": 16,
+    "h": 9
+   }
+  },
+  {
+   "title": "ScribeVente AI",
+   "kind": "Assistant marketing · mobile",
+   "desc": "Assistant marketing en application mobile pour écrire ses messages de vente.",
+   "video": {
+    "provider": "vimeo",
+    "id": "1240747136",
+    "title": "ScribeVente AI",
+    "w": 16,
+    "h": 9
+   }
+  },
+  {
+   "title": "Talio",
+   "kind": "Application métier · atelier de couture",
+   "desc": "Tableau de bord, clients et mesures, commandes, calculs de coupe, coûts et qualité, studio IA et gestion d’atelier.",
+   "video": {
+    "provider": "wistia",
+    "id": "2ca4v9m4w2",
+    "title": "Talio — Gestion & Coupe pour Couturiers",
+    "w": 960,
+    "h": 540
+   }
+  }
+ ],
+ "social": [
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/youtube-nouveau-compte-01.png?updatedAt=1797009376835",
+   "w": 1002,
+   "h": 898,
+   "label": "Nouveau compte YouTube"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-01.jpg?updatedAt=1797009380945",
+   "w": 720,
+   "h": 1612,
+   "label": "TikTok · monétisation 1"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-02.jpg?updatedAt=1797009376303",
+   "w": 609,
+   "h": 1280,
+   "label": "TikTok · monétisation 2"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-03.jpg?updatedAt=1797009373096",
+   "w": 582,
+   "h": 1280,
+   "label": "TikTok · monétisation 3"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-04.webp?updatedAt=1797009371666",
+   "w": 756,
+   "h": 1292,
+   "label": "TikTok · monétisation 4"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-05.webp?updatedAt=1797009370523",
+   "w": 704,
+   "h": 1336,
+   "label": "TikTok · monétisation 5"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-06.webp?updatedAt=1797009372442",
+   "w": 756,
+   "h": 1290,
+   "label": "TikTok · monétisation 6"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-07.jpg?updatedAt=1797009371468",
+   "w": 576,
+   "h": 963,
+   "label": "TikTok · monétisation 7"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-08.png",
+   "w": 720,
+   "h": 1612,
+   "label": "TikTok · monétisation 8"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/tiktok-monetisation-capture-09.png",
+   "w": 720,
+   "h": 1612,
+   "label": "TikTok · monétisation 9"
+  }
+ ],
+ "proofShots": [
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/Capture%20d'%C3%A9cran%202026-12-20%20162403.png",
+   "w": 1356,
+   "h": 955,
+   "label": "Échange · demande de création"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/Capture%20d'%C3%A9cran%202026-12-20%20162324.png",
+   "w": 1359,
+   "h": 952,
+   "label": "Échange · accompagnement"
+  },
+  {
+   "src": "https://ik.imagekit.io/ufov4j4ys/Capture%20d'%C3%A9cran%202026-12-20%20162349.png",
+   "w": 1365,
+   "h": 951,
+   "label": "Échange · retour d’un apprenant"
+  },
+  {
+   "src": "https://ik.imagekit.io/chsfxgtcb/Capture%20d'%C3%A9cran%202026-12-24%20214444.png?updatedAt=1798145405215",
+   "w": 1368,
+   "h": 960,
+   "label": "Échange · demande de vidéo"
+  },
+  {
+   "src": "https://ik.imagekit.io/chsfxgtcb/Capture%20d'%C3%A9cran%202026-12-24%20214320.png?updatedAt=1798145405169",
+   "w": 1366,
+   "h": 966,
+   "label": "Échange · diagnostic TikTok"
+  },
+  {
+   "src": "https://ik.imagekit.io/chsfxgtcb/Capture%20d'%C3%A9cran%202026-12-24%20214545.png?updatedAt=1798145405192",
+   "w": 1365,
+   "h": 967,
+   "label": "Échange · avis après le module 3"
+  },
+  {
+   "src": "https://ik.imagekit.io/chsfxgtcb/Capture%20d'%C3%A9cran%202026-12-24%20214132.png?updatedAt=1798145405204",
+   "w": 1366,
+   "h": 957,
+   "label": "Échange · accompagnement personnalisé"
+  }
+ ],
+ "program": [
+  {
+   "n": "Intro",
+   "title": "Comment bien suivre la formation",
+   "text": "Une leçon d’introduction pour démarrer du bon pied et savoir comment avancer, leçon par leçon.",
+   "items": [
+    "Organisation du parcours",
+    "Où demander de l’aide (WhatsApp)"
+   ]
+  },
+  {
+   "n": "Module 1",
+   "title": "Les bases d’AI Motion Design (téléphone & PC)",
+   "text": "Les outils gratuits à installer et la méthode pour démarrer sans logiciel lourd.",
+   "items": [
+    "Réaliser sa première vidéo motion (exemple appliqué à un commerçant)",
+    "Créer une vidéo motion avec Gemini et Pinterest",
+    "Whiteboard animation avec Gemini (mise à jour)",
+    "Motion design pro avec Claude et Codex (skill gratuit)"
+   ]
+  },
+  {
+   "n": "Bonus",
+   "title": "Apprends réellement le Motion",
+   "text": "Un parcours complémentaire pour comprendre ce qui rend une vidéo professionnelle.",
+   "items": [
+    "Fondamentaux : 12 principes de Disney, courbes cubic-bezier, safe zones 1080×1920, match cut",
+    "Les couleurs en motion design",
+    "Typographie & polices",
+    "Sons, effets sonores (SFX) & mixage audio"
+   ]
+  },
+  {
+   "n": "Module 2",
+   "title": "Transformer une image fixe en Motion Flyer animé",
+   "text": "Faire apparaître le produit, ses avantages, son prix et l’appel à l’action. Un flyer est une affiche.",
+   "items": [
+    "Motion Flyers",
+    "Du visuel statique à l’affiche vivante"
+   ]
+  },
+  {
+   "n": "Module 3",
+   "title": "Créer une vidéo publicitaire complète, de A à Z",
+   "text": "De l’idée au script, aux scènes, aux mouvements, à la voix off et au sound design, avec l’IA.",
+   "items": [
+    "Écrire le script et organiser les scènes",
+    "Montage vidéo avec l’IA",
+    "Voix off & sound design"
+   ]
+  },
+  {
+   "n": "Module 4",
+   "title": "Créer et héberger des sites web animés gratuitement",
+   "text": "Concevoir des pages de vente et des sites vitrines animés depuis un téléphone.",
+   "items": [
+    "Prendre en main Systeme.io et créer un compte gratuit",
+    "Masterclass : pages et tunnels de vente avec l’IA",
+    "Découvrir Codex et créer des pages autrement",
+    "Créer des sites premium avec Claude Code et l’IA"
+   ]
+  },
+  {
+   "n": "Module 5",
+   "title": "Trouver ses premiers clients & encaisser",
+   "text": "Prospection des commerces locaux, des lives TikTok et fixation des prix : 10 000 à 50 000 FCFA et plus selon l’offre.",
+   "items": [
+    "Business, prospection et clients",
+    "Cas pratiques",
+    "Fixer ses prix"
+   ]
+  },
+  {
+   "n": "Module 6",
+   "title": "Pack Bonus complet",
+   "text": "Monétisation TikTok/YouTube, automatisation de contenu avec l’IA, canal WhatsApp, livre offert et affiliation.",
+   "items": [
+    "TikTok & YouTube : niche, contenu, monétisation, TikTok Ads",
+    "Automatisation de contenu avec l’IA",
+    "Canal WhatsApp « Premiers clients »",
+    "Livre : « Pourquoi tes clients disent NON et comment leur faire dire OUI »",
+    "Programme d’affiliation"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Je suis débutant : est-ce que la formation est faite pour moi ?",
+   "a": "Oui. Le programme commence par les bases : prendre en main les outils, savoir quoi leur demander et suivre les méthodes pas à pas. Que tu sois étudiant, commerçant, artisan ou débutant, tu peux avancer avec un téléphone ou un ordinateur, à condition de pratiquer. Tu peux aussi demander de l’aide sur WhatsApp si tu bloques pendant un exercice."
+  },
+  {
+   "q": "Qu’est-ce que je vais apprendre à faire ?",
+   "a": "Créer des Motion Flyers, des vidéos publicitaires et des sites animés avec l’aide de l’IA, puis présenter tes créations et trouver tes premiers clients. Tu découvriras aussi les pistes de création de contenu et de monétisation présentées dans la formation."
+  },
+  {
+   "q": "Puis-je suivre la formation avec un seul téléphone ?",
+   "a": "Oui. La formation a été préparée et présentée aussi avec un téléphone. Tu peux suivre les leçons et réaliser les exercices sur téléphone ; un ordinateur reste aussi compatible."
+  },
+  {
+   "q": "Qu’est-ce que la bibliothèque de templates ?",
+   "a": "C’est une base de modèles prêts à copier : chaque template contient un prompt complet (scènes, rythme, formats, animations). Tu le copies, tu le colles dans ton IA, tu remplaces tes textes et tes couleurs, et l’IA sait exactement quoi faire. La copie est réservée aux membres de la formation."
+  },
+  {
+   "q": "Est-ce que je vais forcément gagner de l’argent ?",
+   "a": "Non, aucun revenu n’est garanti. Moi et plusieurs de mes apprenants avons obtenu des résultats avec l’IA, mais la formation te donne des méthodes et des ressources à appliquer : ta pratique, tes offres et tes démarches comptent aussi. En travaillant régulièrement, tu te donnes de meilleures chances d’avancer."
+  },
+  {
+   "q": "Je préfère que tu réalises ma vidéo : c’est possible ?",
+   "a": "Oui, c’est l’offre freelance. Tu m’expliques ton projet sur WhatsApp, je te propose une idée et un prix accessible, puis je réalise ta vidéo ou ton motion flyer dans le format qu’il te faut (vertical 9:16 ou horizontal 16:9)."
+  },
+  {
+   "q": "Je n’ai pas beaucoup de temps. Est-ce que je peux quand même avancer ?",
+   "a": "Oui. Tu avances leçon par leçon et tu pratiques quand tu es disponible. Pour démarrer une création, explique simplement ton idée à l’IA avec tes mots : une consigne claire peut déjà lancer un premier résultat que tu pourras améliorer."
+  }
+ ],
+ "pays": [
+  "MTN Money",
+  "Moov Money",
+  "Orange Money",
+  "Wave",
+  "Crypto",
+  "Celtiis Cash",
+  "Carte Visa / Mastercard"
+ ],
+ "cats": [
+  "Tous",
+  "Pub produit",
+  "Commerce local",
+  "Flyers animés",
+  "SaaS & apps",
+  "Réseaux sociaux",
+  "Titres & intros",
+  "Chiffres",
+  "Sites animés"
+ ],
+ "templates": [
+  {
+   "id": "pub-produit",
+   "title": "Pub produit premium",
+   "cat": "Pub produit",
+   "kind": "cards",
+   "format": "9:16",
+   "dur": "10 s",
+   "desc": "La photo du produit est la star : elle apparaît au moment du « reveal ».",
+   "style": "Cinéma, fond sombre dégradé, reflets doux, typographie fine et grande.",
+   "scenes": [
+    "Hook : une phrase choc de 4 mots en gros, qui tape à l’écran",
+    "Le produit est caché derrière un rideau de lumière, puis se révèle en zoom lent",
+    "3 bénéfices apparaissent un par un avec des icônes qui pop",
+    "Prix en gros avec un léger rebond + étiquette « Offre limitée »",
+    "Appel à l’action : bouton animé + numéro WhatsApp"
+   ]
+  },
+  {
+   "id": "pub-prix-barre",
+   "title": "Promo prix barré",
+   "cat": "Pub produit",
+   "kind": "counter",
+   "format": "1:1",
+   "dur": "8 s",
+   "desc": "L’ancien prix est barré, le nouveau prix tombe en compteur. Idéal pour les soldes.",
+   "style": "Couleurs franches, grosses formes, sticker « -30 % » qui tourne.",
+   "scenes": [
+    "Titre « Promo » qui claque avec shake léger",
+    "Ancien prix qui apparaît puis se fait barrer d’un trait rouge",
+    "Nouveau prix qui descend en compteur jusqu’à la valeur finale",
+    "Sticker de réduction qui s’imprime avec un effet tampon",
+    "Adresse / contact + flèche qui pointe vers le bouton"
+   ]
+  },
+  {
+   "id": "pub-formation",
+   "title": "Pub pour une formation",
+   "cat": "Pub produit",
+   "kind": "list",
+   "format": "9:16",
+   "dur": "20 s",
+   "desc": "Hook, le problème, ce qu’on obtient, 2 preuves, prix et inscription.",
+   "style": "Fond clair, texte noir très gros, surlignage violet, captures d’écran réelles.",
+   "scenes": [
+    "Hook : une question qui touche (« Tu veux gagner avec ton téléphone ? »)",
+    "Le blocage : 3 mots barrés un par un",
+    "Ce que tu reçois : 3 lignes qui se cochent",
+    "2 preuves : captures d’écran qui glissent en cartes",
+    "Prix qui apparaît en compteur puis bouton « Je m’inscris »"
+   ]
+  },
+  {
+   "id": "commerce-3-services",
+   "title": "Pub commerçant · 3 services",
+   "cat": "Commerce local",
+   "kind": "phone",
+   "format": "9:16",
+   "dur": "15 s",
+   "desc": "Le problème, trois services, trois preuves, une offre : pensé pour un petit commerce.",
+   "style": "Chaleureux, couleurs de la marque, photos réelles du commerce.",
+   "scenes": [
+    "Problème posé en une phrase, sur la photo du commerce",
+    "Trois services : une carte par service qui entre de la droite",
+    "Trois preuves : avis, nombre de clients, années d’expérience",
+    "Une seule offre claire (ex. -10 % cette semaine)",
+    "Adresse, horaires et bouton WhatsApp"
+   ]
+  },
+  {
+   "id": "restaurant",
+   "title": "Pub restaurant / maquis",
+   "cat": "Commerce local",
+   "kind": "cards",
+   "format": "9:16",
+   "dur": "12 s",
+   "desc": "Photo d’accroche, trois plats avec prix, lieu, horaires et offre du jour.",
+   "style": "Gourmand : couleurs chaudes, grain léger, plats qui zooment avec vapeur animée.",
+   "scenes": [
+    "Photo hook plein écran avec un titre en 3 mots",
+    "Trois plats : photo + nom + prix qui s’empilent",
+    "Le lieu et les horaires sur une carte arrondie",
+    "Offre du jour avec étiquette qui oscille",
+    "« Viens nous voir » + localisation animée"
+   ]
+  },
+  {
+   "id": "beaute",
+   "title": "Salon de coiffure / beauté",
+   "cat": "Commerce local",
+   "kind": "split",
+   "format": "9:16",
+   "dur": "10 s",
+   "desc": "Avant / après, tarifs, prise de rendez-vous en un tap.",
+   "style": "Pastel chic, transitions en balayage, typographie élégante.",
+   "scenes": [
+    "Titre du salon avec effet de soulignement dessiné",
+    "Avant / après : un rideau qui balaye l’image",
+    "Liste des tarifs qui se déroule comme un menu",
+    "Bouton « Réserver » avec pulsation et numéro"
+   ]
+  },
+  {
+   "id": "noel",
+   "title": "Pub de fêtes / saisonnière",
+   "cat": "Commerce local",
+   "kind": "ring",
+   "format": "9:16",
+   "dur": "12 s",
+   "desc": "Noël, Tabaski, rentrée, Saint-Valentin : une pub saisonnière réutilisable.",
+   "style": "Ambiance festive, confettis, lumières qui clignotent, couleurs de saison.",
+   "scenes": [
+    "Compte à rebours jusqu’à la fête avec chiffres qui rebondissent",
+    "Produits en vedette qui tombent et rebondissent",
+    "Message de vœux de la boutique en lettres animées",
+    "Offre de saison + contact"
+   ]
+  },
+  {
+   "id": "immo",
+   "title": "Annonce immobilière",
+   "cat": "Commerce local",
+   "kind": "bars",
+   "format": "16:9",
+   "dur": "20 s",
+   "desc": "Photo principale, prix, caractéristiques, pièces, quartier, prise de visite.",
+   "style": "Sobre et haut de gamme, plans lents, chiffres en typographie fine.",
+   "scenes": [
+    "Photo principale avec le prix qui s’affiche en bandeau",
+    "Caractéristiques : chambres, salles de bain, surface, en pictos",
+    "Défilé des pièces avec zoom lent (effet Ken Burns)",
+    "Le quartier : 3 points forts avec un petit plan stylisé",
+    "Réserver une visite : bouton + numéro"
+   ]
+  },
+  {
+   "id": "flyer-affiche",
+   "title": "Affiche qui s’anime",
+   "cat": "Flyers animés",
+   "kind": "title",
+   "format": "9:16",
+   "dur": "8 s",
+   "desc": "Tu donnes une affiche fixe, elle devient un motion flyer : produit, avantages, prix, CTA.",
+   "style": "Respecte exactement la charte de l’affiche d’origine, animations propres et rapides.",
+   "scenes": [
+    "Découper l’affiche en calques (fond, produit, titre, prix, contact)",
+    "Le fond respire doucement, le produit entre avec un léger rebond",
+    "Le titre se révèle mot par mot",
+    "Les avantages apparaissent en pastilles",
+    "Prix en gros qui pulse, contact en bas qui clignote une fois"
+   ]
+  },
+  {
+   "id": "flyer-event",
+   "title": "Flyer d’événement",
+   "cat": "Flyers animés",
+   "kind": "ring",
+   "format": "9:16",
+   "dur": "10 s",
+   "desc": "Nom de l’événement, date, lieu, invités, bouton réserver.",
+   "style": "Néon, contrastes forts, formes géométriques qui tournent.",
+   "scenes": [
+    "Nom de l’événement avec un effet néon qui s’allume",
+    "Date et lieu dans deux blocs qui glissent",
+    "Invités : trois cartes avec photos qui tournent",
+    "Compteur de places + bouton « Réserve ta place »"
+   ]
+  },
+  {
+   "id": "flyer-menu",
+   "title": "Menu / liste de prix animée",
+   "cat": "Flyers animés",
+   "kind": "list",
+   "format": "1:1",
+   "dur": "8 s",
+   "desc": "Une liste de produits avec prix qui s’écrit ligne par ligne.",
+   "style": "Look papier / tableau, traits dessinés à la main.",
+   "scenes": [
+    "Titre qui se dessine comme à la craie",
+    "Chaque ligne s’écrit puis le prix se coche à droite",
+    "Un produit « star » est entouré d’un cercle dessiné",
+    "Contact et adresse en pied de page"
+   ]
+  },
+  {
+   "id": "saas-teaser",
+   "title": "Teaser SaaS en 3 temps",
+   "cat": "SaaS & apps",
+   "kind": "cards",
+   "format": "16:9",
+   "dur": "20 s",
+   "desc": "Logo, titre + sous-titre, CTA avec URL. Le classique d’un lancement.",
+   "style": "Verre dépoli, objets 3D brillants, interface réelle de ton app.",
+   "scenes": [
+    "Logo qui se forme avec un effet de pièces qui s’assemblent",
+    "Titre fort + sous-titre avec ton écran réel en perspective",
+    "3 fonctions clés qui s’allument sur l’interface",
+    "CTA : URL en grand + bouton qui brille"
+   ]
+  },
+  {
+   "id": "app-promo",
+   "title": "Promo d’application mobile",
+   "cat": "SaaS & apps",
+   "kind": "phone",
+   "format": "9:16",
+   "dur": "15 s",
+   "desc": "Trois écrans de l’app, la note, le bouton télécharger.",
+   "style": "Téléphones flottants, ombres douces, couleurs de la marque.",
+   "scenes": [
+    "Hook : le problème que l’app résout",
+    "Trois écrans réels qui défilent dans un téléphone",
+    "Note 4,8★ et nombre d’utilisateurs en compteur",
+    "Badges de téléchargement + QR / lien"
+   ]
+  },
+  {
+   "id": "tuto-3-etapes",
+   "title": "Tutoriel en 3 étapes",
+   "cat": "SaaS & apps",
+   "kind": "list",
+   "format": "16:9",
+   "dur": "20 s",
+   "desc": "Hook, trois étapes avec curseur animé et badge d’étape, écran de fin.",
+   "style": "Interface claire, curseur qui clique, zooms sur les zones utiles.",
+   "scenes": [
+    "Hook : le résultat final montré en premier",
+    "Étape 1, 2, 3 : curseur qui clique, badge numéroté qui apparaît",
+    "Zoom sur la zone importante à chaque étape",
+    "Écran de fin : récap + prochain tuto"
+   ]
+  },
+  {
+   "id": "nouveaute",
+   "title": "Annonce d’une nouveauté",
+   "cat": "SaaS & apps",
+   "kind": "title",
+   "format": "9:16",
+   "dur": "8 s",
+   "desc": "Puce « NOUVEAU », la fonction en action, un bénéfice, disponible aujourd’hui.",
+   "style": "Minimal, une couleur d’accent, grande typographie.",
+   "scenes": [
+    "Puce NOUVEAU qui pop",
+    "La fonction en action dans une carte d’interface",
+    "Une phrase bénéfice, mot clé surligné",
+    "Disponible aujourd’hui + lien"
+   ]
+  },
+  {
+   "id": "hook-boucle",
+   "title": "Hook TikTok en boucle",
+   "cat": "Réseaux sociaux",
+   "kind": "ring",
+   "format": "9:16",
+   "dur": "5 s",
+   "desc": "Une accroche qui boucle sans coupure, avec zones de sécurité TikTok / Reels.",
+   "style": "Texte énorme, rythme rapide, fin qui rejoint le début.",
+   "scenes": [
+    "Phrase d’accroche mot par mot, très rapide",
+    "Un élément visuel qui tourne et ramène au début",
+    "Respecter les zones de sécurité haut, bas et droite"
+   ]
+  },
+  {
+   "id": "3-astuces",
+   "title": "3 astuces sur écrans de téléphone",
+   "cat": "Réseaux sociaux",
+   "kind": "phone",
+   "format": "9:16",
+   "dur": "20 s",
+   "desc": "Une accroche, trois astuces sur de vrais écrans, « enregistre ce post ».",
+   "style": "Fond uni, écrans de téléphone en gros plan, texte à surligner.",
+   "scenes": [
+    "Hook : « 3 astuces pour… »",
+    "Astuce 1, 2, 3 : écran du téléphone + sous-titre animé",
+    "Fin : « Enregistre pour plus tard » avec flèche qui rebondit"
+   ]
+  },
+  {
+   "id": "face-cam",
+   "title": "Face caméra · mots derrière la tête",
+   "cat": "Réseaux sociaux",
+   "kind": "title",
+   "format": "9:16",
+   "dur": "15 s",
+   "desc": "Tu parles, les mots passent derrière toi (détourage) et sont sous-titrés en direct.",
+   "style": "Sous-titres dynamiques, mots clés dans des boîtes de couleur.",
+   "scenes": [
+    "Détourer la personne et placer les mots clés derrière",
+    "Sous-titres mot par mot, mots forts en couleur",
+    "Petits effets : zoom léger sur les moments forts"
+   ]
+  },
+  {
+   "id": "avis-client",
+   "title": "Carte avis client",
+   "cat": "Réseaux sociaux",
+   "kind": "cards",
+   "format": "1:1",
+   "dur": "8 s",
+   "desc": "Citation d’un client, nom, rôle, étoiles : pour pages de vente et posts.",
+   "style": "Carte blanche, guillemets géants, étoiles qui s’allument une à une.",
+   "scenes": [
+    "Guillemets qui apparaissent avec rebond",
+    "La citation s’écrit mot par mot",
+    "Étoiles qui s’allument + nom et rôle",
+    "Logo de la marque en pied"
+   ]
+  },
+  {
+   "id": "avant-apres",
+   "title": "Avant / après",
+   "cat": "Réseaux sociaux",
+   "kind": "split",
+   "format": "16:9",
+   "dur": "7 s",
+   "desc": "Un curseur révèle l’après : bureau, photo, site, logo, produit.",
+   "style": "Avant en niveaux de gris, après en couleurs vives.",
+   "scenes": [
+    "Avant : image désaturée avec légère vibration",
+    "Un curseur traverse l’écran et révèle la version colorée",
+    "Titre au centre : « Avant / Après » + résultat chiffré"
+   ]
+  },
+  {
+   "id": "titre-neon",
+   "title": "Titre néon",
+   "cat": "Titres & intros",
+   "kind": "title",
+   "format": "16:9",
+   "dur": "4 s",
+   "desc": "Ton titre s’écrit au néon sur fond sombre. Parfait pour ouvrir une vidéo.",
+   "style": "Néon violet et bleu, halo lumineux, fumée légère.",
+   "scenes": [
+    "Le tube néon se dessine lettre par lettre",
+    "Scintillement, puis halo stable",
+    "Sous-titre qui apparaît en fondu"
+   ]
+  },
+  {
+   "id": "titre-choc",
+   "title": "Titre choc · vitre qui casse",
+   "cat": "Titres & intros",
+   "kind": "title",
+   "format": "9:16",
+   "dur": "4 s",
+   "desc": "Un choc, une vitre se brise, les lettres arrivent une par une.",
+   "style": "Contraste fort, éclats 3D, shake de caméra.",
+   "scenes": [
+    "Impact : écran qui tremble",
+    "Fissures puis éclats de verre qui volent",
+    "Lettres qui arrivent une à une avec rebond"
+   ]
+  },
+  {
+   "id": "intro-yt",
+   "title": "Intro de chaîne YouTube",
+   "cat": "Titres & intros",
+   "kind": "ring",
+   "format": "16:9",
+   "dur": "5 s",
+   "desc": "Le logo se monte, le nom claque, le slogan glisse, zoom de sortie.",
+   "style": "Géométrique, formes qui s’assemblent, son « whoosh ».",
+   "scenes": [
+    "Éléments du logo qui s’assemblent",
+    "Nom de la chaîne qui frappe l’écran",
+    "Slogan qui glisse vers le haut, puis zoom traversant"
+   ]
+  },
+  {
+   "id": "end-screen",
+   "title": "Écran de fin YouTube",
+   "cat": "Titres & intros",
+   "kind": "cards",
+   "format": "16:9",
+   "dur": "20 s",
+   "desc": "Merci, cercle d’abonnement, deux cadres pour les prochaines vidéos, rythme de publication.",
+   "style": "Épuré, deux cadres vides prévus pour les vidéos suggérées.",
+   "scenes": [
+    "Titre de remerciement",
+    "Cercle « S’abonner » qui pulse",
+    "Deux cadres vidéo avec bords animés",
+    "Jours de publication en bas"
+   ]
+  },
+  {
+   "id": "countdown",
+   "title": "Compte à rebours événement",
+   "cat": "Titres & intros",
+   "kind": "counter",
+   "format": "9:16",
+   "dur": "10 s",
+   "desc": "10 à 1 en grosses secondes, puis le nom de l’événement explose.",
+   "style": "Chiffres 3D, particules, flash lumineux à zéro.",
+   "scenes": [
+    "Chiffres de 10 à 1 qui frappent à chaque seconde",
+    "Flash à zéro",
+    "Nom, date et lieu en grosses lettres"
+   ]
+  },
+  {
+   "id": "stat-spotlight",
+   "title": "Chiffre en vedette",
+   "cat": "Chiffres",
+   "kind": "counter",
+   "format": "1:1",
+   "dur": "6 s",
+   "desc": "Un seul énorme chiffre avec texte au-dessus et en dessous (« 3x plus vite »).",
+   "style": "Typographie géante, une seule couleur, fond très simple.",
+   "scenes": [
+    "Texte d’intro au-dessus",
+    "Chiffre qui monte de 0 à la valeur en gros",
+    "Phrase de contexte et source en bas"
+   ]
+  },
+  {
+   "id": "graph-barres",
+   "title": "Barres qui grandissent",
+   "cat": "Chiffres",
+   "kind": "bars",
+   "format": "16:9",
+   "dur": "12 s",
+   "desc": "Revenus, croissance, résultats : des barres animées avec valeurs qui montent.",
+   "style": "Barres arrondies, couleurs de la marque, grille discrète.",
+   "scenes": [
+    "Axes et grille qui apparaissent",
+    "Barres qui poussent une à une avec compteur",
+    "La meilleure barre est mise en avant avec une étiquette"
+   ]
+  },
+  {
+   "id": "revenus",
+   "title": "Résultat de la semaine",
+   "cat": "Chiffres",
+   "kind": "counter",
+   "format": "9:16",
+   "dur": "10 s",
+   "desc": "Nombre de commandes, vidéos réalisées et montant, présentés en cartes qui s’allument.",
+   "style": "Tableau de bord moderne, chiffres qui défilent.",
+   "scenes": [
+    "Titre « Cette semaine »",
+    "Trois cartes avec chiffres en compteur",
+    "Phrase de conclusion + CTA"
+   ]
+  },
+  {
+   "id": "site-vente",
+   "title": "Page de vente animée au scroll",
+   "cat": "Sites animés",
+   "kind": "site",
+   "format": "16:9",
+   "dur": "Site",
+   "desc": "Une page de vente : hero, bénéfices, preuves, prix, FAQ, avec animations au défilement.",
+   "style": "Moderne, arrondis, ombres douces, animations d’entrée sur chaque section.",
+   "scenes": [
+    "Hero : titre + sous-titre + 2 boutons",
+    "Bénéfices en 3 cartes",
+    "Preuves : vidéos et captures",
+    "Prix + bouton de paiement",
+    "FAQ accordéon + footer"
+   ]
+  },
+  {
+   "id": "site-vitrine",
+   "title": "Site vitrine restaurant / boutique",
+   "cat": "Sites animés",
+   "kind": "site",
+   "format": "16:9",
+   "dur": "Site",
+   "desc": "Un site vitrine avec vidéo en fond, menu ou catalogue, localisation et contact.",
+   "style": "Photos plein écran, parallaxe douce, typographie premium.",
+   "scenes": [
+    "Hero plein écran avec vidéo en fond",
+    "Menu ou catalogue en grille",
+    "Avis clients",
+    "Carte + horaires + bouton WhatsApp"
+   ]
+  },
+  {
+   "id": "site-portfolio",
+   "title": "Portfolio freelance animé",
+   "cat": "Sites animés",
+   "kind": "site",
+   "format": "16:9",
+   "dur": "Site",
+   "desc": "Un portfolio pour montrer tes vidéos, tes services, tes tarifs et te faire contacter.",
+   "style": "Grille de vidéos qui se lisent sur place, curseur personnalisé, transitions fluides.",
+   "scenes": [
+    "Hero avec ton nom et ta promesse",
+    "Grille de réalisations (vidéos verticales et horizontales)",
+    "Services et tarifs",
+    "Formulaire qui ouvre WhatsApp"
+   ]
+  }
+ ],
+ "services": [
+  {
+   "i": "🎬",
+   "t": "Pubs motion design",
+   "d": "Des pubs animées qui présentent ton produit et ton offre, prêtes pour tes réseaux et tes clients."
+  },
+  {
+   "i": "📱",
+   "t": "Reels & TikTok",
+   "d": "Des formats verticaux 9:16 rythmés, pensés pour capter l’attention dès la première seconde."
+  },
+  {
+   "i": "🖼️",
+   "t": "Motion flyers",
+   "d": "Ton affiche fixe devient une affiche animée : produit, avantages, prix et appel à l’action."
+  },
+  {
+   "i": "🌐",
+   "t": "Sites & apps animés",
+   "d": "Pages de vente, sites vitrines, jeux et applications métier conçus avec l’IA."
+  }
+ ],
+ "checkout": "https://elites-business.mymaketou.shop/products/lart-de-creer-des-videos-motion-design-motion-flyers-et-sites-animes-avec-lia/checkout",
+ "price": "4 500 FCFA",
+ "logo": "https://ik.imagekit.io/ufov4j4ys/Logo%20AI%20Motion%20Design.jpeg?updatedAt=1797364035114",
+ "photo": "https://ik.imagekit.io/chsfxgtcb/profile-pic.png"
+}
